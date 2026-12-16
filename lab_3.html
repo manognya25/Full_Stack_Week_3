@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Positioning and Float</title>
+    <style>
+        .box1 {
+            position: static;
+            background: lightblue;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        .box2 {
+            position: relative;
+            top: 10px;
+            left: 20px;
+            background: lightgreen;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        img {
+            float: left;
+            width: 100px;
+            margin-right: 10px;
+        }
+
+        .container {
+            position: relative;
+            height: 150px;
+        }
+
+        .sidebar {
+            position: absolute;
+            left: 0;
+            width: 120px;
+            background: orange;
+            padding: 10px;
+        }
+
+        .content {
+            margin-left: 150px;
+            background: lightblue;
+            padding: 10px;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: navy;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        body {
+            padding-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>Fixed Header</header>
+
+    <h3>1. Static and Relative</h3>
+    <div class="box1">Static Box</div>
+    <div class="box2">Relative Box</div>
+
+    <h3>2. Float Image</h3>
+    <img src="https://th.bing.com/th/id/OIP.Xr_ZOGgPIBV0Jm-8tqdk3gHaEv?w=274&h=190&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Sample Image" width="200" alt="Image">
+    <p>This is a paragraph of text beside the floated image.</p>
+
+    <h3>3. Two Column Layout</h3>
+    <div class="container">
+        <div class="sidebar">Sidebar</div>
+        <div class="content">Main Content Area</div>
+    </div>
+
+    <h3>4. Fixed Header</h3>
+    <p>Scroll the page to see the fixed header.</p>
+    <p style="height:600px;">Page content</p>
+</body>
+</html>
