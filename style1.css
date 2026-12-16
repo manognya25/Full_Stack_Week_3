@@ -1,46 +1,36 @@
-
-/* Element selector */
 p {
     color: blue;
-    font-family: Arial;
+    font-size: 18px;
 }
-
-/* ID selector */
 #box {
     background-color: lightyellow;
-    padding: 10px;
-    border: 1px solid black;
+    border: 2px solid orange; 
 }
-
-/* Class selector */
-.special {
-    color: red;
+.sub {
+    color: green;
     font-weight: bold;
 }
-
-/* Pseudo-element ::before */
 h2::before {
-    content: "★ ";
+    content: "** ";
     color: orange;
 }
-
-/* Attribute selector */
 a[href*="http"] {
-    color: green;
+    color: red;
+    text-decoration: none;
 }
-
-/* Pseudo-class :hover */
 a:hover {
-    color: red;
+    color: purple;
+    text-decoration: underline;
 }
-
-/* Pseudo-element ::first-letter */
 p::first-letter {
+    color: darkred;
     font-size: 25px;
-    color: red;
+    font-weight: bold;
 }
-
-/* Pseudo-class :nth-child(even) */
 li:nth-child(even) {
-    background-color: lightgray;
+    background-color: lightblue;
+    padding: 8px;
+}
+h2 {
+    color: darkblue;
 }
